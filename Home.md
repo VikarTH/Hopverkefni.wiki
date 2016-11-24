@@ -8,12 +8,13 @@ Tölvuleikjaritgerð Hópverkefni
 OVERWATCH
 
 **(Along svarar eftirfarandi spurningar:)**
-Í ritgerðinni verður að koma fram eftirtalinn atriði:
+
  1. Hvaða tegund af tölvuleik er um að ræða
  2. Hvenær var hann búinn til 
  3. Hverjir eru höfundar og framleiðendur
 
 **(Vikar svarar eftirfarandi spurningar:)**
+
 4. Hverjir eru notendur leiksins (aldur – kyn - áhugamál)
 
 Meðal aldur er 18-25, og spila aðra leiki.
