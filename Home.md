@@ -1,10 +1,7 @@
 
 **Mæting:** 
-
 Along hefur mætt í alla tíma.
-
 Vikar hefur mætt í alla tíma.
-
 
 
 Tölvuleikjaritgerð Hópverkefni
@@ -37,6 +34,14 @@ Framtíðarhorf leiksins er að halda leiknum á floti með að laga allar villu
 ______________________________________________
  7. Heimildaskrá
 (Verður sett á eftir.)
+
+1. http://www.gameinformer.com/b/features/archive/2016/08/24/designing-overwatch-from-titan-to-torbjorn.aspx	
+2. http://www.polygon.com/2014/11/7/7174991/blizzard-announces-overwatch // http://www.usatoday.com/story/tech/gaming/2014/11/07/blizzard-blizzcon/18659307/
+3. https://www.furiouspaul.com/overwatch/basics/game-modes.html
+4. https://www.youtube.com/watch?v=jq-HwvYjLLg
+5. https://playoverwatch.com/en-us/blog/20098640/
+6. https://docs.google.com/forms/d/1OnZdc8_ddT4aKMUideJ3ntP-boGmwjv5kjD71yp0F_A/viewanalytics
+
 
 8. Ritgerðin á að vera á íslensku eða á móðurmáli nemenda.
 Er á íslensku.
