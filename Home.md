@@ -4,9 +4,6 @@ Along hefur mætt í alla tíma.
 Vikar hefur mætt í alla tíma.
 
 
-Tölvuleikjaritgerð Hópverkefni
-OVERWATCH
-
 **(Along svarar eftirfarandi spurningar:)**
 
  1. Hvaða tegund af tölvuleik er um að ræða
