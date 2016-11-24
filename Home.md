@@ -1,1 +1,2 @@
-Welcome to the Hopverkefni wiki!
+
+Mæting : Við höfum báðir mætt í alla  tíma.
