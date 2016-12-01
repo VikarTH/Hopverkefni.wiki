@@ -1,10 +1,10 @@
 
 **Mæting:** 
 
-Along hefur mætt í alla tíma (3).
+Along hefur mætt í alla tíma (4).
 
 
-Vikar hefur mætt í alla tíma (3).
+Vikar hefur mætt í alla tíma (4).
 
 
 **(Along svarar eftirfarandi spurningar:)**
